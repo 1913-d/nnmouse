@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nnmouse"
+version = "0.1.0"
+description = "轻量鼠标轨迹步长生成器（numpy 推理，与 C++ 生成器同前向）"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.20"]
+license = { text = "GPL-3.0" }
+authors = [{ name = "1913-d" }]
+
+[tool.setuptools]
+packages = ["nnmouse"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+nnmouse = ["models/*.npz"]
