@@ -2,7 +2,7 @@
 
 轻量级鼠标轨迹步长生成器。输入终点误差，按「时间」或「步数」生成每 8ms 的位移增量序列，用于产生类人的鼠标移动。纯 numpy 推理，无需 PyTorch / ONNX。
 
-内置基模权重 `gen_s1_wob2.npz`，模型结构与训练流程来自公开工具链 [clone-your-move](https://github.com/1913-d/clone-your-move)；推理与 C++ 版生成器保持同一前向与 float32 权重口径。
+内置基模权重 `gen_s1_wob2.npz`，模型结构与训练流程来自公开工具链 [clone-your-move](https://github.com/1913-d/clone-your-move)。
 
 ## 能做什么
 
